@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="cl-confee: A Common Lisp command-line tool for generating configuration files" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="cl-confee: Planned configuration file generator in Common Lisp, with only a stub so far" width="880"></p>
 
-<p align="center"><strong>A Common Lisp command-line tool for generating configuration files</strong></p>
+<p align="center"><strong>Planned configuration file generator in Common Lisp, with only a stub so far</strong></p>
 
 <p align="center"><a href="https://github.com/conao3/cl-confee/stargazers"><img src="https://img.shields.io/github/stars/conao3/cl-confee?style=flat" alt="GitHub stars"></a></p>
 
